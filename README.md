@@ -79,6 +79,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402 Example Gallery (GitHub)](https://github.com/coinbase/x402/tree/main/examples)
 - [x402 Analytics Examples](https://github.com/RemsLabs/x402-analytics-examples) - Practical examples demonstrating x402-analytics usage with buyer and seller implementations.
 - [x402 Starter Kit – by Nader Dabit](https://github.com/dabit3/x402-starter-kit) – Simplest starter kit for building and deploying x402 APIs quickly.
+- - [Radar Cripto Omega + x402 M2M Suite](https://x402.omegascriptsvip.com) - Live x402 v2 pay-per-call API on Base (USDC) with 8 endpoints for AI agents (multi-chain anti-rug token scan, domain phishing audit, Base wallet check, static code audit, headless scraping, PNG card generation, Whisper transcription, and OCR).
 
 
 ### Security & Ops
